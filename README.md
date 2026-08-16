@@ -1,5 +1,8 @@
 # 💫 About Me:
-Hi 👋 I'm Khushi!<br><br>🎓 CSE (Data Science) Student<br>💻 Interested in Java & Software Development<br>🌱 Currently learning and building projects<br>🚀 Exploring Backend Development, AI & Data Science<br>
+Hi 👋 I'm Khushi!<br><br>
+CSE (Data Science) Student | Interested in Java & Software Development | Currently learning and building projects |
+Exploring Backend Development, AI & Data Science
+<br>
 
 
 ## 🌐 Socials:
