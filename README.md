@@ -15,4 +15,4 @@ Exploring Backend Development, AI & Data Science
 ![](https://streak-stats.demolab.com/?user=khushiramesh&theme=shadow_green&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=khushiramesh&theme=shadow_green&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
